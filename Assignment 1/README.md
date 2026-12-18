@@ -63,27 +63,27 @@ demonstration.
   ------------------------------------------------------------------------
   Collection            Description                    Number of documents
   --------------------- --------------------- ----------------------------
-  `customers`           Customer details,                               12
+    `customers`           Customer details,                               12
                         location, loyalty     
                         tier and account      
                         status                
 
-  `products`            Product names,                                  12
+    `products`            Product names,                                  12
                         categories, prices,   
                         suppliers and         
                         availability          
 
-  `orders`              Customer orders,                                15
+    `orders`              Customer orders,                                15
                         order dates, status,  
                         items and shipping    
                         address               
 
-  `payments`            Payment method,                                 15
+    `payments`            Payment method,                                 15
                         payment status,       
                         amount and payment    
                         date                  
 
-  `inventory`           Product stock by                                12
+    `inventory`           Product stock by                                12
                         warehouse and reorder 
                         level                 
 
@@ -101,16 +101,11 @@ the five main collections.
 Each main collection uses MongoDB's `_id` field as its unique document
 identifier.
 
--   **Customers:** One customer can place multiple orders. The
-    `customerId` field in an order refers to a customer's `_id`.
--   **Products:** A product can appear in multiple order items. Each
-    order item stores a `productId` that refers to a product's `_id`.
--   **Orders:** Each order belongs to one customer. In this sample
-    dataset, each order has one corresponding payment record.
--   **Payments:** The `orderId` field refers to the related order's
-    `_id`.
--   **Inventory:** Each inventory record refers to a product through
-    `productId`. The sample contains one inventory record per product.
+-   **Customers:**      One customer can place multiple orders. The `customerId` field in an order refers to a customer's `_id`.
+-   **Products:**       A product can appear in multiple order items. Each order item stores a `productId` that refers to a product's `_id`.
+-   **Orders:**         Each order belongs to one customer. In this sample dataset, each order has one corresponding payment record.
+-   **Payments:**       The `orderId` field refers to the related order's `id`.
+-   **Inventory:**      Each inventory record refers to a product through `productId`. The sample contains one inventory record per product.
 
 MongoDB does not enforce these references as relational foreign-key
 constraints. The project stores the related IDs in documents and can
@@ -141,13 +136,13 @@ business records.
 
 ## 7. Dataset Preparation
 
-The five main collections contain 66 synthetic documents:
+The five main collections contain 66 synthetic records:
 
--   12 customer documents.
--   12 product documents.
--   15 order documents.
--   15 payment documents.
--   12 inventory documents.
+-   12 customer records.
+-   12 product records.
+-   15 order records.
+-   15 payment records.
+-   12 inventory records.
 
 The data was prepared using the following rules:
 
@@ -176,22 +171,22 @@ The data dictionary describes the main fields used in the collections.
   -----------------------------------------------------------------------
   Collection              Important fields        Purpose
   ----------------------- ----------------------- -----------------------
-  `customers`             `_id`, `name`, `email`, Identifies customers
-                          `city`, `joinedAt`,     and stores their basic
-                          `loyaltyTier`, `active` details.
+    `customers`             `_id`, `name`, `email`, Identifies customers
+                          `city`, `joinedAt`,       and stores their basic
+                          `loyaltyTier`, `active`   details.
 
-  `products`              `_id`, `name`,          Stores product
+    `products`              `_id`, `name`,          Stores product
                           `category`,             information and selling
                           `unitPrice`,            prices.
                           `supplier`, `active`    
 
-  `orders`                `_id`, `customerId`,    Stores order details,
+    `orders`                `_id`, `customerId`,    Stores order details,
                           `orderDate`, `status`,  embedded items and
                           `items`,                delivery information.
                           `shippingAddress`,      
                           `totalAmount`           
 
-  `payments`              `_id`, `orderId`,       Stores payment
+    `payments`              `_id`, `orderId`,       Stores payment
                           `method`,               information for orders.
                           `paymentStatus`,        
                           `amount`, `paidAt`      
@@ -269,12 +264,12 @@ The accompanying ZIP contains three JavaScript files:
   -----------------------------------------------------------------------
   File                                Purpose
   ----------------------------------- -----------------------------------
-  `1_Dataset.js`                      Creates the `shopsphere_mongo`
+    `1_Dataset.js`                      Creates the `shopsphere_mongo`
                                       database and inserts the five main
                                       collections and their synthetic
                                       records.
 
-  `2_Cleaning.js`                     Creates the staging data, performs
+    `2_Cleaning.js`                     Creates the staging data, performs
                                       cleaning and validation, and stores
                                       the cleaned result.
 
