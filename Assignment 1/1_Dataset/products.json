@@ -1,0 +1,98 @@
+[
+  {
+    "_id": "P001",
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "unitPrice": 2499,
+    "supplier": "SoundTech",
+    "active": true
+  },
+  {
+    "_id": "P002",
+    "name": "Smart Watch",
+    "category": "Electronics",
+    "unitPrice": 4999,
+    "supplier": "TimePlus",
+    "active": true
+  },
+  {
+    "_id": "P003",
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "unitPrice": 1799,
+    "supplier": "SoundTech",
+    "active": true
+  },
+  {
+    "_id": "P004",
+    "name": "Mixer Grinder",
+    "category": "Home Appliances",
+    "unitPrice": 3299,
+    "supplier": "HomeEase",
+    "active": true
+  },
+  {
+    "_id": "P005",
+    "name": "Air Fryer",
+    "category": "Home Appliances",
+    "unitPrice": 6499,
+    "supplier": "HomeEase",
+    "active": true
+  },
+  {
+    "_id": "P006",
+    "name": "Backpack",
+    "category": "Fashion",
+    "unitPrice": 2899,
+    "supplier": "UrbanCarry",
+    "active": true
+  },
+  {
+    "_id": "P007",
+    "name": "Desk Lamp",
+    "category": "Home",
+    "unitPrice": 1499,
+    "supplier": "BrightLife",
+    "active": true
+  },
+  {
+    "_id": "P008",
+    "name": "Water Bottle",
+    "category": "Lifestyle",
+    "unitPrice": 799,
+    "supplier": "HydroCo",
+    "active": true
+  },
+  {
+    "_id": "P009",
+    "name": "Yoga Mat",
+    "category": "Fitness",
+    "unitPrice": 1199,
+    "supplier": "FitWorks",
+    "active": true
+  },
+  {
+    "_id": "P010",
+    "name": "Power Bank",
+    "category": "Electronics",
+    "unitPrice": 2199,
+    "supplier": "VoltPro",
+    "active": true
+  },
+  {
+    "_id": "P011",
+    "name": "Laptop Stand",
+    "category": "Office",
+    "unitPrice": 999,
+    "supplier": "WorkSpace",
+    "active": true
+  },
+  {
+    "_id": "P012",
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "unitPrice": 1899,
+    "supplier": "ClickTech",
+    "active": true
+  }
+]

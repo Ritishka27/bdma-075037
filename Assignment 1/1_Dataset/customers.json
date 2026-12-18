@@ -1,0 +1,146 @@
+[
+  {
+    "_id": "C001",
+    "name": "Aarav Sharma",
+    "email": "aarav@example.com",
+    "city": "Delhi",
+    "state": "Delhi",
+    "joinedAt": {
+      "$date": "2025-01-12T00:00:00.000Z"
+    },
+    "loyaltyTier": "Gold",
+    "active": true
+  },
+  {
+    "_id": "C002",
+    "name": "Diya Mehta",
+    "email": "diya@example.com",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "joinedAt": {
+      "$date": "2025-02-08T00:00:00.000Z"
+    },
+    "loyaltyTier": "Silver",
+    "active": true
+  },
+  {
+    "_id": "C003",
+    "name": "Kabir Rao",
+    "email": "kabir@example.com",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "joinedAt": {
+      "$date": "2025-03-14T00:00:00.000Z"
+    },
+    "loyaltyTier": "Bronze",
+    "active": true
+  },
+  {
+    "_id": "C004",
+    "name": "Ananya Iyer",
+    "email": "ananya@example.com",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "joinedAt": {
+      "$date": "2025-04-03T00:00:00.000Z"
+    },
+    "loyaltyTier": "Gold",
+    "active": true
+  },
+  {
+    "_id": "C005",
+    "name": "Vivaan Kapoor",
+    "email": "vivaan@example.com",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "joinedAt": {
+      "$date": "2025-04-21T00:00:00.000Z"
+    },
+    "loyaltyTier": "Silver",
+    "active": true
+  },
+  {
+    "_id": "C006",
+    "name": "Meera Nair",
+    "email": "meera@example.com",
+    "city": "Kochi",
+    "state": "Kerala",
+    "joinedAt": {
+      "$date": "2025-05-09T00:00:00.000Z"
+    },
+    "loyaltyTier": "Bronze",
+    "active": true
+  },
+  {
+    "_id": "C007",
+    "name": "Arjun Verma",
+    "email": "arjun@example.com",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "joinedAt": {
+      "$date": "2025-06-17T00:00:00.000Z"
+    },
+    "loyaltyTier": "Gold",
+    "active": true
+  },
+  {
+    "_id": "C008",
+    "name": "Sara Khan",
+    "email": "sara@example.com",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "joinedAt": {
+      "$date": "2025-07-02T00:00:00.000Z"
+    },
+    "loyaltyTier": "Silver",
+    "active": true
+  },
+  {
+    "_id": "C009",
+    "name": "Rohan Das",
+    "email": "rohan@example.com",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "joinedAt": {
+      "$date": "2025-08-19T00:00:00.000Z"
+    },
+    "loyaltyTier": "Bronze",
+    "active": true
+  },
+  {
+    "_id": "C010",
+    "name": "Ishita Patel",
+    "email": "ishita@example.com",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "joinedAt": {
+      "$date": "2025-09-11T00:00:00.000Z"
+    },
+    "loyaltyTier": "Gold",
+    "active": true
+  },
+  {
+    "_id": "C011",
+    "name": "Neil Thomas",
+    "email": "neil@example.com",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "joinedAt": {
+      "$date": "2025-10-05T00:00:00.000Z"
+    },
+    "loyaltyTier": "Silver",
+    "active": true
+  },
+  {
+    "_id": "C012",
+    "name": "Tara Singh",
+    "email": "tara@example.com",
+    "city": "Gurugram",
+    "state": "Haryana",
+    "joinedAt": {
+      "$date": "2025-11-22T00:00:00.000Z"
+    },
+    "loyaltyTier": "Bronze",
+    "active": false
+  }
+]

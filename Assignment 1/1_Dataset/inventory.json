@@ -1,0 +1,86 @@
+[
+  {
+    "_id": "INV001",
+    "productId": "P001",
+    "warehouse": "Delhi",
+    "quantityOnHand": 25,
+    "reorderLevel": 8
+  },
+  {
+    "_id": "INV002",
+    "productId": "P002",
+    "warehouse": "Mumbai",
+    "quantityOnHand": 12,
+    "reorderLevel": 5
+  },
+  {
+    "_id": "INV003",
+    "productId": "P003",
+    "warehouse": "Bengaluru",
+    "quantityOnHand": 30,
+    "reorderLevel": 10
+  },
+  {
+    "_id": "INV004",
+    "productId": "P004",
+    "warehouse": "Chennai",
+    "quantityOnHand": 9,
+    "reorderLevel": 5
+  },
+  {
+    "_id": "INV005",
+    "productId": "P005",
+    "warehouse": "Delhi",
+    "quantityOnHand": 4,
+    "reorderLevel": 6
+  },
+  {
+    "_id": "INV006",
+    "productId": "P006",
+    "warehouse": "Kochi",
+    "quantityOnHand": 16,
+    "reorderLevel": 5
+  },
+  {
+    "_id": "INV007",
+    "productId": "P007",
+    "warehouse": "Noida",
+    "quantityOnHand": 7,
+    "reorderLevel": 4
+  },
+  {
+    "_id": "INV008",
+    "productId": "P008",
+    "warehouse": "Hyderabad",
+    "quantityOnHand": 40,
+    "reorderLevel": 12
+  },
+  {
+    "_id": "INV009",
+    "productId": "P009",
+    "warehouse": "Kochi",
+    "quantityOnHand": 6,
+    "reorderLevel": 8
+  },
+  {
+    "_id": "INV010",
+    "productId": "P010",
+    "warehouse": "Kolkata",
+    "quantityOnHand": 14,
+    "reorderLevel": 6
+  },
+  {
+    "_id": "INV011",
+    "productId": "P011",
+    "warehouse": "Ahmedabad",
+    "quantityOnHand": 18,
+    "reorderLevel": 5
+  },
+  {
+    "_id": "INV012",
+    "productId": "P012",
+    "warehouse": "Pune",
+    "quantityOnHand": 11,
+    "reorderLevel": 5
+  }
+]

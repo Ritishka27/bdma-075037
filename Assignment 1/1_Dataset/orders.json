@@ -1,0 +1,337 @@
+[
+  {
+    "_id": "O1001",
+    "customerId": "C001",
+    "orderDate": {
+      "$date": "2026-01-05T00:00:00.000Z"
+    },
+    "status": "Delivered",
+    "items": [
+      {
+        "productId": "P001",
+        "quantity": 2,
+        "unitPrice": 2499
+      },
+      {
+        "productId": "P008",
+        "quantity": 1,
+        "unitPrice": 799
+      }
+    ],
+    "shippingAddress": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "postalCode": "110001"
+    },
+    "totalAmount": 5797
+  },
+  {
+    "_id": "O1002",
+    "customerId": "C002",
+    "orderDate": {
+      "$date": "2026-01-18T00:00:00.000Z"
+    },
+    "status": "Delivered",
+    "items": [
+      {
+        "productId": "P002",
+        "quantity": 1,
+        "unitPrice": 4999
+      }
+    ],
+    "shippingAddress": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "postalCode": "400001"
+    },
+    "totalAmount": 4999
+  },
+  {
+    "_id": "O1003",
+    "customerId": "C003",
+    "orderDate": {
+      "$date": "2026-02-03T00:00:00.000Z"
+    },
+    "status": "Shipped",
+    "items": [
+      {
+        "productId": "P003",
+        "quantity": 2,
+        "unitPrice": 1799
+      }
+    ],
+    "shippingAddress": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "postalCode": "560001"
+    },
+    "totalAmount": 3598
+  },
+  {
+    "_id": "O1004",
+    "customerId": "C004",
+    "orderDate": {
+      "$date": "2026-02-14T00:00:00.000Z"
+    },
+    "status": "Delivered",
+    "items": [
+      {
+        "productId": "P004",
+        "quantity": 1,
+        "unitPrice": 3299
+      },
+      {
+        "productId": "P008",
+        "quantity": 2,
+        "unitPrice": 799
+      }
+    ],
+    "shippingAddress": {
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "postalCode": "600001"
+    },
+    "totalAmount": 4897
+  },
+  {
+    "_id": "O1005",
+    "customerId": "C005",
+    "orderDate": {
+      "$date": "2026-03-02T00:00:00.000Z"
+    },
+    "status": "Cancelled",
+    "items": [
+      {
+        "productId": "P005",
+        "quantity": 1,
+        "unitPrice": 6499
+      }
+    ],
+    "shippingAddress": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "postalCode": "302001"
+    },
+    "totalAmount": 6499
+  },
+  {
+    "_id": "O1006",
+    "customerId": "C006",
+    "orderDate": {
+      "$date": "2026-03-16T00:00:00.000Z"
+    },
+    "status": "Delivered",
+    "items": [
+      {
+        "productId": "P006",
+        "quantity": 1,
+        "unitPrice": 2899
+      }
+    ],
+    "shippingAddress": {
+      "city": "Kochi",
+      "state": "Kerala",
+      "postalCode": "682001"
+    },
+    "totalAmount": 2899
+  },
+  {
+    "_id": "O1007",
+    "customerId": "C007",
+    "orderDate": {
+      "$date": "2026-04-04T00:00:00.000Z"
+    },
+    "status": "Processing",
+    "items": [
+      {
+        "productId": "P007",
+        "quantity": 2,
+        "unitPrice": 1499
+      }
+    ],
+    "shippingAddress": {
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "postalCode": "201301"
+    },
+    "totalAmount": 2998
+  },
+  {
+    "_id": "O1008",
+    "customerId": "C008",
+    "orderDate": {
+      "$date": "2026-04-19T00:00:00.000Z"
+    },
+    "status": "Delivered",
+    "items": [
+      {
+        "productId": "P009",
+        "quantity": 1,
+        "unitPrice": 1199
+      },
+      {
+        "productId": "P008",
+        "quantity": 1,
+        "unitPrice": 799
+      }
+    ],
+    "shippingAddress": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "postalCode": "500001"
+    },
+    "totalAmount": 1998
+  },
+  {
+    "_id": "O1009",
+    "customerId": "C009",
+    "orderDate": {
+      "$date": "2026-05-01T00:00:00.000Z"
+    },
+    "status": "Delivered",
+    "items": [
+      {
+        "productId": "P010",
+        "quantity": 2,
+        "unitPrice": 2199
+      }
+    ],
+    "shippingAddress": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "postalCode": "700001"
+    },
+    "totalAmount": 4398
+  },
+  {
+    "_id": "O1010",
+    "customerId": "C010",
+    "orderDate": {
+      "$date": "2026-05-11T00:00:00.000Z"
+    },
+    "status": "Shipped",
+    "items": [
+      {
+        "productId": "P011",
+        "quantity": 2,
+        "unitPrice": 999
+      }
+    ],
+    "shippingAddress": {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "postalCode": "380001"
+    },
+    "totalAmount": 1998
+  },
+  {
+    "_id": "O1011",
+    "customerId": "C011",
+    "orderDate": {
+      "$date": "2026-05-23T00:00:00.000Z"
+    },
+    "status": "Delivered",
+    "items": [
+      {
+        "productId": "P012",
+        "quantity": 1,
+        "unitPrice": 1899
+      }
+    ],
+    "shippingAddress": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postalCode": "411001"
+    },
+    "totalAmount": 1899
+  },
+  {
+    "_id": "O1012",
+    "customerId": "C001",
+    "orderDate": {
+      "$date": "2026-06-02T00:00:00.000Z"
+    },
+    "status": "Delivered",
+    "items": [
+      {
+        "productId": "P002",
+        "quantity": 1,
+        "unitPrice": 4999
+      },
+      {
+        "productId": "P010",
+        "quantity": 1,
+        "unitPrice": 2199
+      }
+    ],
+    "shippingAddress": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "postalCode": "110001"
+    },
+    "totalAmount": 7198
+  },
+  {
+    "_id": "O1013",
+    "customerId": "C003",
+    "orderDate": {
+      "$date": "2026-06-09T00:00:00.000Z"
+    },
+    "status": "Placed",
+    "items": [
+      {
+        "productId": "P003",
+        "quantity": 1,
+        "unitPrice": 1799
+      }
+    ],
+    "shippingAddress": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "postalCode": "560001"
+    },
+    "totalAmount": 1799
+  },
+  {
+    "_id": "O1014",
+    "customerId": "C004",
+    "orderDate": {
+      "$date": "2026-06-17T00:00:00.000Z"
+    },
+    "status": "Delivered",
+    "items": [
+      {
+        "productId": "P005",
+        "quantity": 1,
+        "unitPrice": 6499
+      }
+    ],
+    "shippingAddress": {
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "postalCode": "600001"
+    },
+    "totalAmount": 6499
+  },
+  {
+    "_id": "O1015",
+    "customerId": "C006",
+    "orderDate": {
+      "$date": "2026-06-25T00:00:00.000Z"
+    },
+    "status": "Delivered",
+    "items": [
+      {
+        "productId": "P009",
+        "quantity": 2,
+        "unitPrice": 1199
+      }
+    ],
+    "shippingAddress": {
+      "city": "Kochi",
+      "state": "Kerala",
+      "postalCode": "682001"
+    },
+    "totalAmount": 2398
+  }
+]
