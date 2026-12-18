@@ -209,44 +209,27 @@ The data dictionary describes the main fields used in the collections.
 
 ## 9. Data Cleaning and Validation
 
-A separate `raw_orders` staging collection is used to demonstrate how
-imperfect data can be prepared before it is used for analysis. The
-intentionally messy records include:
+The following table summarises the data-quality issues identified in the raw dataset and the actions taken during the cleaning process.
 
--   Duplicate business order keys.
--   Missing required values, such as quantity.
--   Numeric values stored as strings.
--   Invalid date values.
--   Inconsistent status formatting and spelling.
--   Negative quantity or amount values.
--   Customer and product references that do not exist in the main
-    collections.
+| Data Quality Issue | Description | Cleaning / Validation Action | Result |
+|---|---|---|---|
+| Duplicate Records | Two records contained the same business order key (`rawOrderKey`). | Removed duplicate records using the business key while retaining one valid record. | Duplicate removed. |
+| Missing Values | One record had a missing quantity. | Checked mandatory fields and excluded records with missing required values. | Invalid record rejected. |
+| Incorrect Data Types | Some numeric values were stored as strings. | Converted valid numeric strings into appropriate numeric data types. | Valid values converted. |
+| Invalid Date Format | One record contained an incorrectly formatted date. | Validated and parsed date values. | Invalid date rejected. |
+| Inconsistent Status | Status values contained inconsistent formatting or spelling. | Trimmed and standardised valid status values against the allowed status list. | Valid status standardised. |
+| Invalid References | One record referred to customer and product IDs that did not exist in the main collections. | Checked references against the `customers` and `products` collections. | Record rejected. |
+| Negative Values | One record contained negative quantity or amount values. | Applied validation rules to reject invalid negative values. | Invalid record rejected. |
 
-The cleaning process follows these steps:
+### 9.2 Cleaning Summary
 
-1.  **Profile the raw data:** inspect the staging documents and identify
-    missing, inconsistent or invalid values.
-2.  **Remove duplicate business records:** identify repeated records
-    using `rawOrderKey` and retain one record for each key. MongoDB
-    `_id` values remain unique.
-3.  **Standardise values:** trim and normalise valid status text.
-4.  **Convert data types:** convert valid numeric strings to numeric
-    values and parse valid date strings into date values.
-5.  **Validate required fields and ranges:** reject records with missing
-    required fields, invalid dates, non-positive quantities or invalid
-    amounts.
-6.  **Validate references:** check that customer and product IDs exist
-    in the corresponding master collections.
-7.  **Store the cleaned result:** write the valid records to
-    `cleaned_orders`.
+| Stage | Number of Records | Description |
+|---|---:|---|
+| Raw Dataset | 4 | Original records inserted into `raw_orders`. |
+| After Duplicate Removal | 3 | Duplicate business order key removed. |
+| After Validation | 1 | Only the record meeting all validation conditions was retained. |
 
-The cleaning demonstration starts with four raw staging documents. After
-duplicate removal, three unique business records remain. After
-validation, one valid record is retained in `cleaned_orders`.
-
-The main five collections are kept separate from this deliberately messy
-staging data. Their generated records follow the dataset rules described
-above.
+**Conclusion:** The cleaning process helped improve data quality by removing duplicate business records, handling missing and invalid values, standardising data types and checking references. The valid record was stored in the `cleaned_orders` collection for further use.
 
 ## 10. Software and Tools
 
