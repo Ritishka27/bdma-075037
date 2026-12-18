@@ -87,8 +87,8 @@ demonstration.
                         warehouse and reorder 
                         level                 
 
-  **Total main          **Five main                                 **66**
-  dataset**             collections**         
+    **Total 5 main          **Five main                                 **66**
+    Tables**             collections**         
   ------------------------------------------------------------------------
 
 The `raw_orders` collection is created separately to demonstrate
