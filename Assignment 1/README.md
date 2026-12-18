@@ -310,24 +310,29 @@ The monthly sales query excludes cancelled orders. Its result represents the gro
 
 1. Open MongoDB Compass.
 2. Connect to a MongoDB deployment.
-3. Open the MongoDB Shell (`mongosh`).
-4. Extract the project ZIP file.
-5. Execute `1_Dataset.js` first to create the database and insert the main dataset.
-6. Execute `2_Cleaning.js` to create the staging data and perform cleaning and validation.
-7. Execute `3_Analysis.js` to run the queries and analysis.
-8. Use MongoDB Compass to view the database and collections.
+3. Create a database named `shopsphere_mongo`.
+4. Create the following five collections:
+   - `customers`
+   - `products`
+   - `orders`
+   - `payments`
+   - `inventory`
+5. Extract the formatted JSON ZIP folder.
+6. Import each Extended JSON file into its corresponding collection using **Add Data → Import JSON** in MongoDB Compass.
+7. Open MongoDB Shell (`mongosh`) and connect to the same database.
+8. Execute `2_Cleaning.js` to perform data cleaning and validation.
+9. Execute `3_Analysis.js` to run the MongoDB queries and business analysis.
+10. Use MongoDB Compass to view the collections and verify the imported and cleaned data.
 
-Each file can be executed in `mongosh` using `load()` with the full file path. For example:
+### Important Notes
 
-```javascript
-load("/absolute/path/1_Dataset.js");
-load("/absolute/path/2_Cleaning.js");
-load("/absolute/path/3_Analysis.js");
-```
-
-**Important:** `1_Dataset.js` drops and recreates the `shopsphere_mongo` database at the beginning. Do not run it again if you want to preserve existing data. The cleaning script drops and recreates only the `raw_orders` and `cleaned_orders` staging collections.
-
-Database credentials and connection strings are not included in this repository.
+- The dataset is provided in MongoDB Extended JSON format to preserve BSON data types, including Date values.
+- Import each JSON file into its matching collection. Do not import all files into a single collection.
+- Do not execute `1_Dataset.js` when using the provided JSON files, as it drops and recreates the database and inserts a separate dataset.
+- Execute the cleaning and analysis scripts in the specified order.
+- The cleaning script creates and uses the `raw_orders` and `cleaned_orders` staging collections.
+- If the collections already contain the imported data, do not repeat the import process, as this may create duplicate records.
+- Database credentials and connection strings are not included in the repository.
 
 ## 12. Limitations
 
