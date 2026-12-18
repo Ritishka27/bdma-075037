@@ -196,7 +196,7 @@ The data dictionary describes the main fields used in the collections.
                           `paymentStatus`,        
                           `amount`, `paidAt`      
 
-  `inventory`             `_id`, `productId`,     Tracks stock available
+    `inventory`             `_id`, `productId`,     Tracks stock available
                           `warehouse`,            and the reorder
                           `quantityOnHand`,       threshold.
                           `reorderLevel`          
@@ -278,7 +278,7 @@ The accompanying ZIP contains three JavaScript files:
                                       cleaning and validation, and stores
                                       the cleaned result.
 
-  `3_Analysis.js`                     Contains the MongoDB analysis and
+    `3_Analysis.js`                     Contains the MongoDB analysis and
                                       query examples for the project.
   -----------------------------------------------------------------------
 
