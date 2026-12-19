@@ -1,0 +1,5 @@
+room_type,listing_count,listings_with_recent_reviews,mean_reviews_last_12m,median_reviews_last_12m
+Entire home/apt,14031,10504,13.953959090585133,5.0
+Hotel room,108,21,2.9166666666666665,0.0
+Private room,967,472,7.1509824198552225,0.0
+Shared room,28,25,11.464285714285714,5.5
