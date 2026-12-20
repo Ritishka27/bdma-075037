@@ -6,6 +6,7 @@ The package contains prepared Athens Inside Airbnb data for the September 2026 s
 - `listings_clean_translated.csv`: 15,134 listings; numeric attributes parsed and neighbourhood English labels added.
 - `reviews_2025_onward.csv`: 347,614 cleaned review records from 2025-01-01 through 2026-09-24.
 - `neighbourhoods_clean_translated.csv`: neighbourhood reference with translated labels.
+-  reviews.csv was too large to upload , can be located at https://drive.google.com/file/d/1DwO0KxD1ozKeqbfJaYmHLRunlzwivKUm/view?usp=drive_link
 
 ## Listing preparation
 1. Retained the listing identifier and fields needed for analysis: neighbourhood, room type, advertised price, and review activity fields.
